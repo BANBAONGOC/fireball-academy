@@ -1,0 +1,603 @@
+{
+  "source": "Lịch dạy Trung tâm Fireball 13,14,15/11/2026",
+  "facilities": [
+    {
+      "displayOrder": 1,
+      "name": "Vũ Trọng Phụng",
+      "manager": "Cô Tuyền"
+    },
+    {
+      "displayOrder": 2,
+      "name": "Sân Văn Phú",
+      "manager": "Cô Thảo"
+    },
+    {
+      "displayOrder": 3,
+      "name": "Sân Phenikaa",
+      "manager": "Cô Ngọc Anh"
+    },
+    {
+      "displayOrder": 4,
+      "name": "ĐH Đại Nam",
+      "manager": "Cô Hương"
+    },
+    {
+      "displayOrder": 5,
+      "name": "Mậu Lương",
+      "manager": "Cô Hồng"
+    },
+    {
+      "displayOrder": 6,
+      "name": "Sân Thành Công",
+      "manager": "Vũ Thị Huyền"
+    },
+    {
+      "displayOrder": 7,
+      "name": "Sân Mạnh Hoàng",
+      "manager": "Vũ Thị Huyền"
+    },
+    {
+      "displayOrder": 8,
+      "name": "Sân Trường Ngôi Sao",
+      "manager": "Cô Bích Ngọc"
+    },
+    {
+      "displayOrder": 9,
+      "name": "Sân X2A Thanh Trì",
+      "manager": "Nguyễn Thị Mừng"
+    },
+    {
+      "displayOrder": 10,
+      "name": "Sân Cường Quốc",
+      "manager": "Cô Trịnh Mai"
+    },
+    {
+      "displayOrder": 11,
+      "name": "Sân Tiểu học Kim Liên",
+      "manager": "Thầy Điền"
+    },
+    {
+      "displayOrder": 12,
+      "name": "Sân Hoàng Cầu",
+      "manager": "Thầy Điền"
+    },
+    {
+      "displayOrder": 13,
+      "name": "Sân bóng Khu D Dương Nội",
+      "manager": "Cô Hằng"
+    },
+    {
+      "displayOrder": 14,
+      "name": "Sân Nguyễn Dương Mễ Trì",
+      "manager": "Thầy Điền"
+    },
+    {
+      "displayOrder": 15,
+      "name": "Sân Giáp Nhất 72 Nguyễn Trãi",
+      "manager": "Thầy Điền"
+    }
+  ],
+  "shifts": [
+    {
+      "facility": "Vũ Trọng Phụng",
+      "day": "SATURDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Nguyễn Văn Nguyên"
+        },
+        {
+          "name": "Tòng Mạnh Toàn"
+        }
+      ]
+    },
+    {
+      "facility": "Vũ Trọng Phụng",
+      "day": "SUNDAY",
+      "start": "17:30",
+      "end": "19:00",
+      "coaches": [
+        {
+          "name": "Nguyễn Văn Nguyên"
+        },
+        {
+          "name": "Tòng Mạnh Toàn"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Văn Phú",
+      "day": "SATURDAY",
+      "start": "06:30",
+      "end": "08:00",
+      "coaches": [
+        {
+          "name": "Trần Anh Tuấn"
+        },
+        {
+          "name": "Dương Tiến Đạt"
+        },
+        {
+          "name": "Bùi Hữu Chiến",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Văn Phú",
+      "day": "SATURDAY",
+      "start": "17:30",
+      "end": "19:00",
+      "coaches": [
+        {
+          "name": "Trần Anh Tuấn"
+        },
+        {
+          "name": "Phạm Tuấn Hải"
+        },
+        {
+          "name": "Trần Quang Dũng"
+        },
+        {
+          "name": "Quan Thanh Tùng"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Văn Phú",
+      "day": "SUNDAY",
+      "start": "06:30",
+      "end": "08:00",
+      "coaches": [
+        {
+          "name": "Trần Anh Tuấn"
+        },
+        {
+          "name": "Dương Tiến Đạt"
+        },
+        {
+          "name": "Quan Thanh Tùng"
+        },
+        {
+          "name": "Bùi Hữu Chiến",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Phenikaa",
+      "day": "SATURDAY",
+      "start": "06:30",
+      "end": "08:00",
+      "coaches": [
+        {
+          "name": "Nguyễn Văn Phước"
+        },
+        {
+          "name": "Trần Minh Quang",
+          "note": "Thử việc"
+        },
+        {
+          "name": "Chu Tuấn Kiệt",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Phenikaa",
+      "day": "SATURDAY",
+      "start": "16:00",
+      "end": "17:30",
+      "coaches": [
+        {
+          "name": "Phan Văn Huynh"
+        },
+        {
+          "name": "Trần Minh Quang",
+          "note": "Thử việc"
+        },
+        {
+          "name": "Chu Tuấn Kiệt",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Phenikaa",
+      "day": "SATURDAY",
+      "start": "17:30",
+      "end": "19:00",
+      "coaches": [
+        {
+          "name": "Nguyễn Văn Phước"
+        },
+        {
+          "name": "Phan Văn Huynh"
+        },
+        {
+          "name": "Phạm Thị Hằng"
+        },
+        {
+          "name": "Ngô Kim Dương"
+        },
+        {
+          "name": "Chu Tuấn Kiệt",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Phenikaa",
+      "day": "SUNDAY",
+      "start": "06:30",
+      "end": "08:00",
+      "coaches": [
+        {
+          "name": "Nguyễn Văn Phước"
+        },
+        {
+          "name": "Phan Văn Huynh"
+        },
+        {
+          "name": "Trần Minh Quang",
+          "note": "Thử việc"
+        },
+        {
+          "name": "Chu Tuấn Kiệt",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "ĐH Đại Nam",
+      "day": "SATURDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Lê Nguyên Hoàn"
+        },
+        {
+          "name": "Nguyễn Bá Dương",
+          "note": "Thấp"
+        }
+      ]
+    },
+    {
+      "facility": "ĐH Đại Nam",
+      "day": "SUNDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Lê Nguyên Hoàn"
+        },
+        {
+          "name": "Nguyễn Bá Dương",
+          "note": "Thấp"
+        }
+      ]
+    },
+    {
+      "facility": "Mậu Lương",
+      "day": "FRIDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Trần Anh Tuấn"
+        },
+        {
+          "name": "Hồ Hữu Tài"
+        },
+        {
+          "name": "Bùi Hữu Chiến",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Mậu Lương",
+      "day": "SATURDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Phạm Hải Long"
+        },
+        {
+          "name": "Hồ Hữu Tài"
+        },
+        {
+          "name": "Dương Tiến Đạt"
+        },
+        {
+          "name": "Trần Tiến Thành"
+        },
+        {
+          "name": "Bùi Hữu Chiến",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Mậu Lương",
+      "day": "SUNDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Phạm Hải Long"
+        },
+        {
+          "name": "Hồ Hữu Tài"
+        },
+        {
+          "name": "Dương Tiến Đạt"
+        },
+        {
+          "name": "Trần Tiến Thành"
+        },
+        {
+          "name": "Bùi Hữu Chiến",
+          "note": "Học việc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Thành Công",
+      "day": "SATURDAY",
+      "start": "17:30",
+      "end": "19:00",
+      "coaches": [
+        {
+          "name": "Nhữ Đức Thịnh"
+        },
+        {
+          "name": "Nguyễn Hoàng Hưng"
+        },
+        {
+          "name": "Nguyễn Duy Hưng"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Thành Công",
+      "day": "SUNDAY",
+      "start": "17:30",
+      "end": "19:00",
+      "coaches": [
+        {
+          "name": "Nhữ Đức Thịnh"
+        },
+        {
+          "name": "Nguyễn Hoàng Hưng"
+        },
+        {
+          "name": "Nguyễn Duy Hưng"
+        },
+        {
+          "name": "Hồ Minh Đức"
+        },
+        {
+          "name": "Ban Bảo Ngọc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Mạnh Hoàng",
+      "day": "SATURDAY",
+      "start": "06:30",
+      "end": "08:00",
+      "coaches": [
+        {
+          "name": "Phạm Tuấn Hải"
+        },
+        {
+          "name": "Hồ Hữu Tài"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Mạnh Hoàng",
+      "day": "SUNDAY",
+      "start": "06:30",
+      "end": "08:00",
+      "coaches": [
+        {
+          "name": "Phạm Tuấn Hải"
+        },
+        {
+          "name": "Hồ Hữu Tài"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Trường Ngôi Sao",
+      "day": "SATURDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Trần Trung Kiên"
+        },
+        {
+          "name": "Nguyễn Ngọc Vũ"
+        },
+        {
+          "name": "Nguyễn Đắc Tuấn Tú"
+        },
+        {
+          "name": "Hồ Minh Đức"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Trường Ngôi Sao",
+      "day": "SUNDAY",
+      "start": "15:00",
+      "end": "16:30",
+      "coaches": [
+        {
+          "name": "Trần Trung Kiên"
+        },
+        {
+          "name": "Nguyễn Ngọc Vũ"
+        }
+      ]
+    },
+    {
+      "facility": "Sân X2A Thanh Trì",
+      "day": "SATURDAY",
+      "start": "07:00",
+      "end": "08:30",
+      "coaches": [
+        {
+          "name": "Ban Bảo Ngọc"
+        },
+        {
+          "name": "Phạm Hải Long"
+        }
+      ]
+    },
+    {
+      "facility": "Sân X2A Thanh Trì",
+      "day": "SUNDAY",
+      "start": "07:00",
+      "end": "08:30",
+      "coaches": [
+        {
+          "name": "Ban Bảo Ngọc"
+        },
+        {
+          "name": "Phạm Hải Long"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Cường Quốc",
+      "day": "SATURDAY",
+      "start": "18:00",
+      "end": "19:30",
+      "coaches": [
+        {
+          "name": "Phan Văn Điền"
+        },
+        {
+          "name": "Chu Tuấn Kiệt",
+          "note": "Học việc"
+        },
+        {
+          "name": "Trần Minh Quang",
+          "note": "Thử việc"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Tiểu học Kim Liên",
+      "day": "MONDAY",
+      "start": "16:45",
+      "end": "18:15",
+      "coaches": [
+        {
+          "name": "Văn Phú Huy"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Tiểu học Kim Liên",
+      "day": "TUESDAY",
+      "start": "16:45",
+      "end": "18:15",
+      "coaches": [
+        {
+          "name": "Hồ Việt Thắng"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Tiểu học Kim Liên",
+      "day": "WEDNESDAY",
+      "start": "16:45",
+      "end": "18:15",
+      "coaches": [
+        {
+          "name": "Văn Phú Huy"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Tiểu học Kim Liên",
+      "day": "FRIDAY",
+      "start": "16:45",
+      "end": "18:15",
+      "coaches": [
+        {
+          "name": "Hồ Việt Thắng"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Hoàng Cầu",
+      "day": "SATURDAY",
+      "start": "16:00",
+      "end": "17:30",
+      "coaches": [
+        {
+          "name": "Nguyễn Hữu Vương"
+        }
+      ]
+    },
+    {
+      "facility": "Sân bóng Khu D Dương Nội",
+      "day": "SATURDAY",
+      "start": "07:00",
+      "end": "08:30",
+      "coaches": [
+        {
+          "name": "Lê Nguyên Hoàn"
+        },
+        {
+          "name": "Nguyễn Duy Hưng"
+        }
+      ]
+    },
+    {
+      "facility": "Sân bóng Khu D Dương Nội",
+      "day": "SUNDAY",
+      "start": "07:00",
+      "end": "08:30",
+      "coaches": [
+        {
+          "name": "Lê Nguyên Hoàn"
+        },
+        {
+          "name": "Nguyễn Duy Hưng"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Nguyễn Dương Mễ Trì",
+      "day": "SATURDAY",
+      "start": "17:30",
+      "end": "19:00",
+      "coaches": [
+        {
+          "name": "Văn Phú Huy"
+        }
+      ]
+    },
+    {
+      "facility": "Sân Giáp Nhất 72 Nguyễn Trãi",
+      "day": "SATURDAY",
+      "start": "10:00",
+      "end": "11:30",
+      "coaches": [
+        {
+          "name": "Trần Trung Kiên"
+        }
+      ]
+    }
+  ]
+}

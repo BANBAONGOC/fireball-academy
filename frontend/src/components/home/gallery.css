@@ -1,0 +1,48 @@
+/* Cụm ảnh trên trang chủ và thư viện ảnh, video. Mọi class bắt đầu bằng ga-. */
+.ga-front { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: repeat(2, clamp(8.5rem, 16vw, 15rem)); gap: .9rem; margin-top: 1.75rem; }
+.ga-front .ga-tile:first-child { grid-row: span 2; }
+.ga-front.is-1 { grid-template-columns: 1fr; }
+.ga-front.is-2 { grid-template-columns: 1fr 1fr; }
+.ga-front.is-2 .ga-tile { grid-row: span 2; }
+.ga-front.is-3 { grid-template-columns: 2fr 1fr; }
+.ga-front.is-4 .ga-tile:nth-child(2) { grid-column: span 2; }
+.ga-tile { position: relative; min-width: 0; }
+.ga-tile > button:first-child { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; border-radius: 14px; background: #dfe6f2; }
+.ga-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.ga-tile > button:first-child:hover img { transform: scale(1.04); }
+.hp .ga-tile > button:first-child:focus-visible { outline: 3px solid #f97316; outline-offset: 2px; }
+.ga-blank { display: grid; place-items: start; width: 100%; height: 100%; padding: .8rem 1rem; background: linear-gradient(135deg, #0d1a38, #24468a); color: #d5ddec; font-weight: 700; }
+.ga-caption { position: absolute; inset: auto 0 0; display: block; overflow: hidden; padding: 2.25rem 1rem .75rem; background: linear-gradient(transparent, rgb(10 20 46 / .84)); color: #fff; font-size: .95rem; font-weight: 600; line-height: 1.35; text-align: left; text-overflow: ellipsis; white-space: nowrap; }
+.ga-play { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: #dc4a08; color: #fff; transform: translate(-50%, -50%); }
+.ga-play svg { width: 1.5rem; height: 1.5rem; margin-left: .2rem; fill: currentColor; }
+.ga-more { position: absolute; inset: 0; display: grid; place-items: center; background: rgb(13 30 72 / .74); color: #fff; font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; }
+
+.ga-head { padding: 1.25rem 4.75rem 1rem 1.75rem; background: linear-gradient(115deg, #0d1a38, #1a3263 55%, #10224a); color: #fff; }
+.ga-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .75rem; }
+.ga-tools .hp-days { margin-right: auto; }
+.ga-tools .he-btn:disabled { opacity: .75; }
+.ga-status { order: 1; flex-basis: 100%; font-weight: 600; }
+.ga-status.is-error { color: #ffc3ba; }
+.ga-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 1.25rem 1.75rem 1.75rem; scrollbar-color: #c3cddf transparent; scrollbar-width: thin; }
+.ga-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: .8rem; }
+.ga-grid .ga-tile { aspect-ratio: 4 / 3; }
+.ga-end, .ga-empty { padding: 2rem 0; color: #526080; text-align: center; }
+
+@media (max-width: 820px) {
+  .ga-front, .ga-front.is-2, .ga-front.is-3 { grid-template-columns: 1fr 1fr; grid-template-rows: none; grid-auto-rows: 30vw; gap: .6rem; }
+  .ga-front .ga-tile:first-child { grid-column: 1 / -1; grid-row: span 2; }
+  .ga-front.is-2 .ga-tile:last-child, .ga-front.is-4 .ga-tile:last-child { grid-column: 1 / -1; }
+  .ga-front.is-4 .ga-tile:nth-child(2) { grid-column: auto; }
+  .ga-caption { font-size: .85rem; }
+  .ga-play { width: 2.75rem; height: 2.75rem; }
+}
+@media (max-width: 560px) {
+  .ga-head { padding: 1.1rem 4rem .8rem 1.1rem; }
+  .ga-tools { margin-right: -2.9rem; }
+  .ga-tools .hp-days { flex-wrap: nowrap; }
+  .ga-scroll { padding: .75rem; }
+  .ga-grid { grid-template-columns: 1fr 1fr; gap: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ga-tile img { transition: none; }
+}

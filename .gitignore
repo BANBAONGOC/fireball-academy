@@ -1,0 +1,18 @@
+# Mật khẩu kết nối database: tuyệt đối không đưa lên Git
+backend/.env
+
+# Thư viện và file sinh ra khi chạy, máy khác tự tạo lại được
+node_modules/
+dist/
+target/
+*.log
+
+# Ảnh xem trước, không thuộc mã nguồn
+Claude outputs/
+
+# Cài đặt riêng của máy
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

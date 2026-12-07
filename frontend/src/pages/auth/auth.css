@@ -1,0 +1,106 @@
+/* Trang Đăng nhập / Đăng ký. Mọi class bắt đầu bằng au-. */
+.au {
+  --navy: #14244b;
+  --fire: #f97316;
+  --soft: #cfd7e6;
+  --edge: clamp(1.25rem, 5vw, 6.5rem);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #fff;
+  color: var(--navy);
+  font: 500 1rem/1.5 Montserrat, system-ui, sans-serif;
+}
+.au a:focus-visible, .au button:focus-visible { outline: 3px solid #ffb37a; outline-offset: 2px; }
+
+.au header { display: flex; align-items: center; gap: 1rem; min-height: 4.5rem; padding: .35rem var(--edge); }
+.au header > a:first-child { margin-right: auto; }
+.au header img { width: auto; height: 3.6rem; }
+.au-hotline, .au-home { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; padding: 0 1.1rem; font-weight: 600; transition: background-color .15s; }
+.au-hotline { border-radius: 99px; background: #f1f4f9; font-weight: 700; }
+.au-home { border: 1px solid #a9b5ca; border-radius: 10px; }
+.au-hotline:hover { background: #e4eaf3; }
+.au-home:hover { background: #f1f4f9; }
+.au header svg { width: 1.1rem; height: 1.1rem; }
+.au-hotline svg { color: var(--fire); }
+
+/* Lớp tối chỉ nằm ở góc trên bên trái để đọc rõ khẩu hiệu; các bé giữ nguyên màu */
+.au main {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.5rem var(--edge);
+  background: linear-gradient(168deg, rgb(10 20 46 / .9), rgb(10 20 46 / .62) 28%, rgb(10 20 46 / 0) 54%), var(--photo) 0 10% / cover #14244b;
+  color: #fff;
+}
+.au-hero { align-self: flex-start; padding-top: clamp(.5rem, 2.5vh, 1.75rem); }
+.au-hero p { padding-left: 1.5rem; border-left: 5px solid var(--fire); font: 400 clamp(2.2rem, min(3.7vw, 8vh), 4.4rem)/1.26 Anton, Impact, sans-serif; text-transform: uppercase; }
+.au-hero span { display: block; }
+.au-hero span + span { color: #ff7a1f; }
+.au-hero ul { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.au-hero li { display: flex; align-items: center; gap: .55rem; padding: .55rem .95rem; border: 1px solid rgb(255 255 255 / .34); border-radius: 10px; background: rgb(20 36 75 / .62); font-size: .95rem; font-weight: 600; }
+.au-hero li svg { width: 1.2rem; height: 1.2rem; }
+
+.au-card { flex: none; width: 27rem; padding: 2rem 2.1rem; border: 1px solid rgb(255 255 255 / .26); border-radius: 20px; background: rgb(17 27 51 / .84); box-shadow: 0 24px 60px rgb(8 15 34 / .4); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+.au-card.is-wide { width: 34rem; }
+.au h1 { font-size: 1.85rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; }
+.au-intro { margin-top: .35rem; color: var(--soft); line-height: 1.45; text-wrap: balance; }
+
+.au form { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.au-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1rem; }
+.au-field label { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 1.6rem; margin-bottom: .35rem; font-size: .95rem; font-weight: 600; }
+.au-field small { padding: .1rem .5rem; border-radius: 6px; background: rgb(249 115 22 / .2); color: #ffb37a; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.au-field > div { position: relative; display: flex; align-items: center; }
+.au-field input, .au-field select { width: 100%; height: 3rem; padding: 0 1rem 0 2.9rem; border: 1px solid rgb(255 255 255 / .36); border-radius: 10px; background: rgb(255 255 255 / .06); color: #fff; font: inherit; outline: none; transition: border-color .15s, box-shadow .15s; }
+.au-field select { padding-right: 2.5rem; appearance: none; cursor: pointer; text-overflow: ellipsis; }
+.au-field option { background: #fff; color: var(--navy); }
+.au-field input[name='password'], .au-field input[name='confirm'] { padding-right: 3.1rem; }
+.au-field input:hover, .au-field select:hover { border-color: rgb(255 255 255 / .6); }
+.au-field input:focus, .au-field select:focus { border-color: var(--fire); box-shadow: 0 0 0 3px rgb(249 115 22 / .28); }
+.au-field .has-error > input, .au-field .has-error > select { border-color: #ff8a7a; }
+/* Trình duyệt tự điền: giữ nền của ô, không hiện mảng xanh */
+.au-field input:-webkit-autofill { -webkit-text-fill-color: #fff; caret-color: #fff; transition: background-color 99999s step-end; }
+.au-field > div > svg { position: absolute; left: 1rem; width: 1.15rem; height: 1.15rem; color: var(--soft); pointer-events: none; }
+.au-field > div > .au-caret { right: .9rem; left: auto; }
+.au-field button { position: absolute; right: .25rem; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 8px; color: var(--soft); }
+.au-field button:hover { color: #fff; }
+.au-field button svg { width: 1.2rem; height: 1.2rem; }
+.au-field p { margin-top: .3rem; color: #ffb3a8; font-size: .9rem; line-height: 1.4; }
+
+.au-alert { padding: .7rem 1rem; border-radius: 10px; background: #fef0ee; color: #a11b10; line-height: 1.45; }
+.au-submit { display: flex; align-items: center; justify-content: center; gap: .6rem; width: 100%; min-height: 3.1rem; margin-top: .4rem; border-radius: 10px; background: linear-gradient(95deg, #ee4a12, #f4650f); color: #fff; font-size: 1.1rem; font-weight: 700; transition: filter .15s; }
+.au-submit:hover { filter: brightness(.92); }
+.au-submit:disabled { opacity: .65; }
+.au-submit svg { width: 1.2rem; height: 1.2rem; }
+.au-switch { margin-top: 1.1rem; text-align: center; }
+.au-switch + .au-switch { margin-top: .4rem; }
+.au-switch a { color: #ff9a4d; font-weight: 700; }
+.au-switch a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.au-done { display: flex; gap: .9rem; margin: 1.5rem 0; padding: 1.1rem 1.25rem; border-radius: 10px; background: #eaf7ef; color: var(--navy); }
+.au-done svg { flex: none; width: 1.75rem; height: 1.75rem; color: #15803d; }
+
+@media (max-width: 1240px) {
+  .au-hero ul { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 1000px) {
+  .au main { flex-direction: column; justify-content: flex-start; gap: 1.25rem; padding: 1.25rem 1rem 2rem; background: linear-gradient(rgb(10 20 46 / .78), rgb(10 20 46 / .3)), var(--photo) 30% 50% / cover #14244b; }
+  .au-hero { align-self: center; width: 100%; max-width: 34rem; padding-top: 0; }
+  .au-hero p { padding-left: 1rem; font-size: clamp(1.7rem, 8vw, 2.6rem); }
+  .au-hero ul { display: none; }
+  .au-card, .au-card.is-wide { width: 100%; max-width: 34rem; }
+}
+@media (max-width: 520px) {
+  .au header { gap: .6rem; min-height: 4rem; padding-inline: 1rem; }
+  .au header img { height: 2.9rem; }
+  .au-hotline { justify-content: center; width: 2.75rem; padding: 0; }
+  .au-hotline span { display: none; }
+  .au-home { padding-inline: .8rem; }
+  .au-card { padding: 1.5rem 1.15rem; }
+  .au-pair { grid-template-columns: minmax(0, 1fr); }
+  .au h1 { font-size: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .au *:not(input) { transition: none !important; }
+}
